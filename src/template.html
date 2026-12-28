@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bartlett Investments — Lease-to-Own Homes in Middle Tennessee</title>
+<meta name="description" content="Move in now, buy it as your own. Lease-to-own homes in Cookeville, Smithville, Rickman and Sparta, Tennessee — locked purchase prices, every payment building your down payment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16241b; --pine:#1e3a29; --moss:#2f5c40; --sage:#7fa58c;
+  --cream:#f6f1e6; --paper:#fffdf7; --brass:#bf9455; --brass-d:#a37c3f;
+  --line:#e3dcc9; --muted:#5c6a5f; --radius:18px;
+  --shadow:0 18px 45px rgba(22,36,27,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--brass-d)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.85rem 1.6rem;font-weight:600;font-size:.98rem;text-decoration:none;transition:.25s;border:2px solid transparent;cursor:pointer}
+.btn-gold{background:var(--brass);color:#fff}
+.btn-gold:hover{background:var(--brass-d);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff;background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-dark{background:var(--pine);color:#fff}
+.btn-dark:hover{background:var(--moss);transform:translateY(-2px)}
+.btn-outline{border-color:var(--pine);color:var(--pine);background:transparent}
+.btn-outline:hover{background:var(--pine);color:#fff}
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(22,36,27,.92);backdrop-filter:blur(10px);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:'Fraunces',serif;font-size:1.28rem;font-weight:700;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--brass)}
+.navlinks{display:flex;gap:2rem;align-items:center}
+.navlinks a{text-decoration:none;font-size:.92rem;font-weight:500;opacity:.92}
+.navlinks a:hover{opacity:1;color:var(--brass)}
+.navlinks .btn{padding:.55rem 1.2rem}
+@media(max-width:820px){.navlinks a:not(.btn){display:none}}
+/* HERO */
+.hero{position:relative;min-height:96vh;display:flex;align-items:flex-end;color:#fff;background:#0e1a12}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,13,.38) 0%,rgba(10,20,13,.06) 40%,rgba(10,20,13,.86) 88%)}
+.hero .wrap{position:relative;z-index:2;padding-top:9rem;padding-bottom:4.2rem;width:100%}
+.hero h1{font-size:clamp(2.6rem,6.2vw,4.6rem);max-width:13ch;margin:.7rem 0 1rem}
+.hero h1 em{font-style:italic;color:#e8c98c}
+.hero p.lede{font-size:clamp(1.05rem,2vw,1.3rem);max-width:56ch;color:#eef2ec}
+.hero .cta{margin-top:1.8rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.chips{margin-top:2.2rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);padding:.45rem .95rem;border-radius:999px;font-size:.86rem;font-weight:500;backdrop-filter:blur(5px)}
+/* SECTIONS */
+section{padding:5.2rem 0}
+.sec-head{max-width:720px;margin-bottom:2.6rem}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.55rem 0 .7rem}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+/* HOW IT WORKS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.9rem;box-shadow:0 6px 22px rgba(22,36,27,.05)}
+.step .num{width:46px;height:46px;border-radius:50%;background:var(--pine);color:#fff;font-family:'Fraunces',serif;font-size:1.25rem;display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+.step h3{font-size:1.3rem;margin-bottom:.5rem}
+.step p{color:var(--muted);font-size:.97rem}
+.termstrip{margin-top:1.6rem;background:var(--pine);color:#eef2ec;border-radius:var(--radius);padding:1.3rem 1.8rem;display:flex;flex-wrap:wrap;gap:.7rem 2.2rem;justify-content:center;text-align:center;font-weight:500}
+.termstrip b{color:#e8c98c}
+/* LISTINGS */
+#homes{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.listing{background:var(--cream);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:2.6rem;display:grid;grid-template-columns:1.15fr 1fr}
+@media(max-width:940px){.listing{grid-template-columns:1fr}}
+.gallery{position:relative;background:#0e1a12}
+.gallery .main{width:100%;height:100%;min-height:340px;object-fit:cover;cursor:zoom-in}
+.tour-video{margin:16px 0 2px;text-align:center}
+.tour-video video{width:min(320px,82vw);aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#0e1a12}
+.tour-cap{font-size:.85rem;color:#5a6b5e;margin-top:6px}
+.badge{position:absolute;top:16px;left:16px;background:var(--brass);color:#fff;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.42rem .85rem;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.badge.soon{background:var(--pine)}
+.thumbs{position:absolute;left:16px;bottom:16px;display:flex;gap:.5rem;flex-wrap:wrap;max-width:calc(100% - 32px)}
+.thumbs img{width:64px;height:46px;object-fit:cover;border-radius:9px;border:2px solid rgba(255,255,255,.65);cursor:pointer;opacity:.85;transition:.2s}
+.thumbs img:hover,.thumbs img.active{opacity:1;border-color:#fff;transform:translateY(-2px)}
+.lbody{padding:2.1rem 2.1rem 2.3rem}
+.lbody h3{font-size:1.75rem;margin-bottom:.15rem}
+.addr{color:var(--muted);font-weight:500;margin-bottom:1rem}
+.specs{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.1rem}
+.spec{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;font-weight:500}
+.lbody p.desc{color:#37443a;font-size:.99rem;margin-bottom:1.3rem}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-bottom:1.5rem}
+.term{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.75rem .95rem}
+.term small{display:block;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.term strong{font-size:1.12rem;font-family:'Fraunces',serif}
+.term strong.gold{color:var(--brass-d)}
+.lcta{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+.fineprint{margin-top:1rem;font-size:.8rem;color:var(--muted)}
+.badge.staged{top:auto;bottom:128px;background:rgba(14,26,18,.85);text-transform:none;letter-spacing:.02em;font-weight:600;font-size:.74rem}
+.unstaged-btn{margin-top:1rem;background:none;border:1.5px solid var(--pine);color:var(--pine);font-weight:600;font-size:.88rem;padding:.55rem 1.1rem;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit}
+.unstaged-btn:hover{background:var(--pine);color:#fff}
+.unstaged{margin-top:1rem}
+.unstaged .gallery{border-radius:15px;overflow:hidden}
+.unstaged-cap{font-size:.85rem;color:var(--muted);margin-bottom:.55rem}
+/* COMING SOON */
+.soon-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+@media(max-width:900px){.soon-grid{grid-template-columns:1fr}}
+.soon-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 26px rgba(22,36,27,.07)}
+.soon-card .plan{background:#fdfcf9;padding:1rem;border-bottom:1px solid var(--line)}
+.soon-card .plan img{width:100%;height:250px;object-fit:contain}
+.soon-card .sbody{padding:1.6rem 1.7rem 1.8rem}
+.soon-card h3{font-size:1.35rem;margin-bottom:.2rem}
+.pill{display:inline-block;background:#e9efe7;color:var(--moss);font-weight:700;font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;padding:.32rem .75rem;border-radius:999px;margin-bottom:.8rem}
+/* ABOUT */
+#about{background:var(--pine);color:#eef2ec}
+#about h2{color:#fff}
+#about .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+@media(max-width:900px){#about .grid{grid-template-columns:1fr}}
+#about p{color:#cfdccf}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:15px;padding:1.2rem}
+.stat strong{display:block;font-family:'Fraunces',serif;font-size:1.9rem;color:#e8c98c}
+.stat small{color:#cfdccf;font-size:.85rem}
+/* FAQ */
+.faq{max-width:820px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+summary{cursor:pointer;padding:1.15rem 1.4rem;font-weight:600;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Fraunces',serif;font-size:1.5rem;color:var(--brass-d);transition:.25s}
+details[open ] summary::after{transform:rotate(45deg)}
+details .a{padding:0 1.4rem 1.25rem;color:var(--muted);font-size:.97rem}
+/* FOOTER */
+footer{background:var(--ink);color:#cfdccf;padding:3.4rem 0 2.4rem}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+@media(max-width:820px){footer .cols{grid-template-columns:1fr}}
+footer h4{color:#fff;font-family:'Fraunces',serif;margin-bottom:.7rem;font-size:1.1rem}
+footer a{color:#e8c98c;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.legal{border-top:1px solid rgba(255,255,255,.14);padding-top:1.4rem;font-size:.8rem;color:#8fa292;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+/* LIGHTBOX + MOBILE CTA */
+#lightbox{position:fixed;inset:0;background:rgba(8,14,10,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+#lightbox.open{display:flex}
+#lightbox img{max-width:96vw;max-height:90vh;border-radius:12px}
+#lightbox button{position:absolute;top:18px;right:22px;background:none;border:none;color:#fff;font-size:2.2rem;cursor:pointer}
+.mobile-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:.6rem}
+.mobile-cta a{flex:1;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+@media(max-width:820px){.mobile-cta{display:flex} body{padding-bottom:70px}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Bartlett <span>Investments</span></a>
+    <div class="navlinks">
+      <a href="#homes">Homes</a>
+      <a href="#how">How It Works</a>
+      <a href="#coming">Coming Soon</a>
+      <a href="#refer">Get $250 Credit</a>
+      <a href="#join">Join the List</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-gold" href="#homes">Apply Now</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="%%IMG:oak-hero%%" alt="Renovated lease-to-own home at twilight in Smithville, Tennessee">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#e8c98c">Bartlett Investments · Middle Tennessee</div>
+    <h1>Rent it. Love it. <em>Own it.</em></h1>
+    <p class="lede">Lease-to-own homes in the Upper Cumberland. Move in now, lock your purchase price today, and let every payment build the down payment on the home you're already living in.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#homes">Browse Available Homes</a>
+      <a class="btn btn-ghost" href="#how">How Lease-to-Own Works</a>
+    </div>
+    <div class="chips">
+      <span class="chip">$5,000 to get started</span>
+      <span class="chip">Purchase price locked for 2 years</span>
+      <span class="chip">~$11–12K credited toward your purchase</span>
+      <span class="chip">Pets welcome</span>
+    </div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">The Program</div>
+      <h2>How lease-to-own works with us</h2>
+      <p>No rent-to-own gimmicks. A clear, written path from moving in to holding the deed — built for people who are close to mortgage-ready and want to lock in their home and their price today.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="num">1</div>
+        <h3>Apply &amp; get screened</h3>
+        <p>Every home starts with an application and screening through Hemlane — it takes a few minutes online. Once your application is approved, we reach out to you personally to schedule your showing — and before signing, a mortgage broker confirms you have a realistic path to a loan by the end of the term.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">2</div>
+        <h3>Move in &amp; build your down payment</h3>
+        <p>Put down $5,000 in option money at signing, then $200 a month in option installments. Every dollar is credited toward your purchase price at closing — roughly $11–12,000 banked by the time you buy, right in line with a typical down payment.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">3</div>
+        <h3>Buy at your locked price</h3>
+        <p>Your purchase price is locked on day one for the full 2-year term — no bidding wars, no surprises if the market moves. We check in on your mortgage readiness at months 12 and 18 so closing day is a formality, not a scramble.</p>
+      </div>
+    </div>
+    <div class="termstrip reveal">
+      <span><b>$5,000</b> option money, credited</span>
+      <span><b>+$200/mo</b> installments, credited</span>
+      <span><b>2-year</b> term</span>
+      <span><b>Price locked</b> from day one</span>
+      <span><b>You handle</b> small repairs up to $500</span>
+    </div>
+  </div>
+</section>
+
+<section id="homes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Available Now</div>
+      <h2>Lease-to-own homes</h2>
+      <p>Applications and screening come first for every home — it protects your time and ours, and approved applicants get the first showings.</p>
+    </div>
+
+    <!-- 251 OAK -->
+    <article class="listing reveal">
+      <div class="gallery" data-gallery>
+        <span class="badge">Available Now</span>
+        <span class="badge staged">Some photos virtually staged</span>
+        <img class="main" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" data-clone="header.hero img.bg" alt="251 Oak Drive exterior at twilight">
+        <div class="thumbs">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Exterior at twilight" class="active">
+          <img src="%%IMG:oak-2%%" alt="251 Oak Drive front exterior">
+          <img src="%%IMG:oak-s1%%" alt="Open-plan living room and kitchen — virtually staged">
+          <img src="%%IMG:oak-s2%%" alt="Kitchen — virtually staged">
+          <img src="%%IMG:oak-s3%%" alt="Dining area — virtually staged">
+          <img src="%%IMG:oak-s4%%" alt="Kitchen and living area, second view — virtually staged">
+          <img src="%%IMG:oak-4%%" alt="Walk-in closet — virtually staged">
+          <img src="%%IMG:oak-5%%" alt="Tiled walk-in shower — virtually staged">
+        </div>
+      </div>
+      <div class="lbody">
+        <h3>251 Oak Drive</h3>
+        <div class="addr">Smithville, TN 37166</div>
+        <div class="specs">
+          <span class="spec">3 bed · 2 bath</span><span class="spec">~2,000 sq ft</span><span class="spec">Built 2014</span><span class="spec">Wooded, private lot</span>
+        </div>
+        <p class="desc">Fully renovated 3-bedroom, 2-bath home on a quiet, wooded lot in Smithville. Brick and shake siding, a tiled walk-in shower, a concrete parking pad, and a storage building out back. Move in now — and buy it as your own.</p>
+        <div class="terms">
+          <div class="term"><small>Lease-to-Own Rent</small><strong>$1,900/mo</strong></div>
+          <div class="term"><small>Purchase Price — Locked</small><strong class="gold">$310,000</strong></div>
+          <div class="term"><small>Option Money</small><strong>$5,000</strong></div>
+          <div class="term"><small>Term</small><strong>2 years</strong></div>
+        </div>
+        <div class="tour-video">
+          <video controls preload="none" poster="%%IMG:oak-poster%%" playsinline>
+            <source src="251-oak-tour-web.mp4" type="video/mp4">
+          </video>
+          <p class="tour-cap">▶ Watch the full walkthrough tour</p>
+        </div>
+        <div class="lcta">
+          <a class="btn btn-dark" href="https://www.hemlane.com/listings/251-oak-drive-smithville-tn-37166/7ff866fd-a1bb-4a22-9167-fc77e00696d4" target="_blank" rel="noopener">Apply on Hemlane</a>
+          <a class="btn btn-outline" href="mailto:bartlettinvestmentstn@gmail.com?subject=Listing%20inquiry%20—%20Bartlett%20Investments&body=Hi%2C%0A%0AI'm%20interested%20in%20one%20of%20your%20lease-to-own%20homes.%0A%0AName%3A%0AHome%20I'm%20asking%20about%3A%0AQuestion%3A">Email Us</a>
+        </div>
+        <p class="fineprint">Refrigerator and dishwasher included. Some interior photos are virtually staged to show how the home looks furnished — the home is unfurnished and furniture is not included. Pets welcome — $50/mo per pet plus a $300 one-time pet fee; some breed restrictions apply.</p>
+        <button class="unstaged-btn" data-unstaged="oak-unstaged">See the rooms empty — unstaged photos</button>
+        <div class="unstaged" id="oak-unstaged" hidden>
+          <p class="unstaged-cap">The same home with no furniture and no staging — exactly how it looks today.</p>
+          <div class="gallery" data-gallery>
+            <img class="main" src="%%IMG:oak-u1%%" alt="Living room, unstaged">
+            <div class="thumbs">
+              <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Living room, unstaged" class="active">
+              <img src="%%IMG:oak-u2%%" alt="Kitchen and great room, unstaged">
+              <img src="%%IMG:oak-u3%%" alt="Bedroom, unstaged">
+              <img src="%%IMG:oak-u7%%" alt="Tiled walk-in shower, unstaged">
+              <img src="%%IMG:oak-u6%%" alt="Stairway, unstaged">
+              <img src="%%IMG:oak-u5%%" alt="Covered patio, unstaged">
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3990 SEVEN SPRINGS -->
+    <article class="listing reveal">
+      <div class="gallery" data-gallery>
+        <span class="badge">Available Now</span>
+        <span class="badge staged">Some photos virtually staged</span>
+        <img class="main" src="%%IMG:seven-1%%" alt="3990 Seven Springs Road exterior at twilight">
+        <div class="thumbs">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Exterior at twilight" class="active">
+          <img src="%%IMG:seven-2%%" alt="Living room — virtually staged">
+          <img src="%%IMG:seven-3%%" alt="Brand-new kitchen — virtually staged">
+          <img src="%%IMG:seven-4%%" alt="Bedroom — virtually staged">
+          <img src="%%IMG:seven-s1%%" alt="Second bedroom — virtually staged">
+          <img src="%%IMG:seven-s2%%" alt="Living room, second view — virtually staged">
+          <img src="%%IMG:seven-s3%%" alt="Kitchen close-up — virtually staged">
+          <img src="%%IMG:seven-bath%%" alt="Bathroom">
+        </div>
+      </div>
+      <div class="lbody">
+        <h3>3990 Seven Springs Road</h3>
+        <div class="addr">Cookeville, TN 38506</div>
+        <div class="specs">
+          <span class="spec">3 bed · 1 bath</span><span class="spec">1,536 sq ft</span><span class="spec">Just under an acre</span><span class="spec">1.5 miles from I-40</span>
+        </div>
+        <p class="desc">Fully remodeled 3-bedroom home just outside Cookeville city limits — a quiet country setting with great views, minutes from town. Brand-new kitchen with stainless appliances, a convection oven and a dual-zone wine cooler; Lifeproof luxury vinyl plank throughout; open living and kitchen layout; an enclosed carport and storage building for two vehicles, plus a 22×25 detached garage. Washer and dryer included.</p>
+        <div class="terms">
+          <div class="term"><small>Lease-to-Own Rent</small><strong>$1,800/mo</strong></div>
+          <div class="term"><small>Purchase Price — Locked</small><strong class="gold">$285,000</strong></div>
+          <div class="term"><small>Option Money</small><strong>$5,000</strong></div>
+          <div class="term"><small>Security Deposit</small><strong>$0</strong></div>
+        </div>
+        <div class="tour-video">
+          <video controls preload="none" poster="%%IMG:seven-poster%%" playsinline>
+            <source src="3990-seven-springs-tour-web.mp4" type="video/mp4">
+          </video>
+          <p class="tour-cap">▶ Watch the full walkthrough tour</p>
+        </div>
+        <div class="lcta">
+          <a class="btn btn-dark" href="https://www.hemlane.com/listings/3990-seven-springs-road-cookeville-tn-38506/32b5c289-64d2-4fae-8828-1a47da596580/" target="_blank" rel="noopener">Apply on Hemlane</a>
+          <a class="btn btn-outline" href="mailto:bartlettinvestmentstn@gmail.com?subject=Listing%20inquiry%20—%20Bartlett%20Investments&body=Hi%2C%0A%0AI'm%20interested%20in%20one%20of%20your%20lease-to-own%20homes.%0A%0AName%3A%0AHome%20I'm%20asking%20about%3A%0AQuestion%3A">Email Us</a>
+        </div>
+        <p class="fineprint">2-year term, with a paid 1-year extension available. Tenant pays utilities. Some interior photos are virtually staged to show how the home looks furnished — the home is unfurnished and furniture is not included. Pets welcome — $50/mo per pet plus a $300 one-time pet fee; some breed restrictions apply.</p>
+        <button class="unstaged-btn" data-unstaged="seven-unstaged">See the rooms empty — unstaged photos</button>
+        <div class="unstaged" id="seven-unstaged" hidden>
+          <p class="unstaged-cap">The same home with no furniture and no staging — exactly how it looks today.</p>
+          <div class="gallery" data-gallery>
+            <img class="main" src="%%IMG:seven-u2%%" alt="Living room and kitchen, unstaged">
+            <div class="thumbs">
+              <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Living room and kitchen, unstaged" class="active">
+              <img src="%%IMG:seven-u3%%" alt="Kitchen, unstaged">
+              <img src="%%IMG:seven-u9%%" alt="Kitchen, second view, unstaged">
+              <img src="%%IMG:seven-u4%%" alt="Bedroom, unstaged">
+              <img src="%%IMG:seven-u5%%" alt="Second bedroom, unstaged">
+              <img src="%%IMG:seven-u6%%" alt="Bathroom, unstaged">
+              <img src="%%IMG:seven-u8%%" alt="Living room, second view, unstaged">
+              <img src="%%IMG:seven-u7%%" alt="Yard and views, unstaged">
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SHADOW LANE -->
+    <article class="listing reveal">
+      <div class="gallery" data-gallery>
+        <span class="badge soon">New — Opening Soon</span>
+        <span class="badge staged">Enhanced &amp; staged photos</span>
+        <img class="main" src="%%IMG:shadow-twilight%%" alt="The remodeled two-story main house at 236 Shadow Lane at twilight">
+        <div class="thumbs">
+          <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Main house — front exterior at twilight" class="active">
+          <img src="%%IMG:shadow-staged%%" alt="Main house — upstairs living area, virtually staged">
+          <img src="%%IMG:shadow-3%%" alt="Main house — kitchen">
+          <img src="%%IMG:shadow-x1%%" alt="Main house — kitchen with refrigerator">
+          <img src="%%IMG:shadow-4%%" alt="Main house — bathroom">
+          <img src="%%IMG:shadow-5%%" alt="Second home — exterior and deck">
+          <img src="%%IMG:shadow-6%%" alt="Second home — living room with fireplace">
+          <img src="%%IMG:shadow-x3%%" alt="Second home — kitchen">
+          <img src="%%IMG:shadow-x4%%" alt="480 sq ft outbuilding">
+        </div>
+      </div>
+      <div class="lbody">
+        <h3>230–236 Shadow Lane — Two Homes, One Price</h3>
+        <div class="addr">Rickman, TN 38580</div>
+        <div class="specs">
+          <span class="spec">Two 3 bed · 2 bath homes</span><span class="spec">1 unrestricted acre</span><span class="spec">480 sq ft workshop</span><span class="spec">Dead-end road</span>
+        </div>
+        <p class="desc">A rare opportunity at the end of a quiet dead-end road in Rickman: live in one home and let the other help make your payment. The two-story main house (1,344 sq ft) just finished a full remodel with waterproof LVP throughout and is move-in ready. The second home (1,456 sq ft) is already rented to a long-term tenant at <strong>$1,340/month</strong> — and that income becomes yours the day you buy. Both homes have their own electric meters, brand-new HVAC and plumbing, and share a wide concrete driveway with room for a boat or work trailer. The main house is also available as a straight 12-month lease at $1,400/month.</p>
+        <div class="terms">
+          <div class="term"><small>Lease-to-Own Rent (Main House)</small><strong>$1,400/mo</strong></div>
+          <div class="term"><small>Purchase Price — Both Homes</small><strong class="gold">$270,000</strong></div>
+          <div class="term"><small>Option Money</small><strong>$5,000</strong></div>
+          <div class="term"><small>Second Home's Rent — Yours at Purchase</small><strong>$1,340/mo</strong></div>
+        </div>
+        <div class="lcta">
+          <a class="btn btn-dark" href="https://www.hemlane.com/listings/236-shadow-lane-rickman-tn-38580/6b5741d6-e834-4c3a-bfaf-693b871c96e8/" target="_blank" rel="noopener">Apply on Hemlane</a>
+          <a class="btn btn-outline" href="mailto:bartlettinvestmentstn@gmail.com?subject=Listing%20inquiry%20—%20Bartlett%20Investments&body=Hi%2C%0A%0AI'm%20interested%20in%20one%20of%20your%20lease-to-own%20homes.%0A%0AName%3A%0AHome%20I'm%20asking%20about%3A%0AQuestion%3A">Email Us</a>
+        </div>
+        <p class="fineprint">The twilight exterior is digitally enhanced to show the home at dusk, and the upstairs living photo is virtually staged to show the room furnished — the home is unfurnished and furniture is not included. Every other photo is unstaged. Applications are open now — apply through Hemlane.</p>
+        <button class="unstaged-btn" data-unstaged="shadow-unstaged">See the rooms empty — unstaged photos</button>
+        <div class="unstaged" id="shadow-unstaged" hidden>
+          <p class="unstaged-cap">Both homes with no furniture and no staging — exactly how they look today.</p>
+          <div class="gallery" data-gallery>
+            <img class="main" src="%%IMG:shadow-u2%%" alt="Main house — upstairs living area, unstaged">
+            <div class="thumbs">
+              <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="Main house — upstairs living area, unstaged" class="active">
+              <img src="%%IMG:shadow-u3%%" alt="Main house — kitchen, unstaged">
+              <img src="%%IMG:shadow-u9%%" alt="Main house — bedroom, unstaged">
+              <img src="%%IMG:shadow-u4%%" alt="Main house — bathroom, unstaged">
+              <img src="%%IMG:shadow-u6%%" alt="Second home — living room with fireplace, unstaged">
+              <img src="%%IMG:shadow-u7%%" alt="Second home — kitchen, unstaged">
+              <img src="%%IMG:shadow-u10%%" alt="Second home — bedroom, unstaged">
+              <img src="%%IMG:shadow-u11%%" alt="Second home — bathroom, unstaged">
+              <img src="%%IMG:shadow-u8%%" alt="Second home — back deck, unstaged">
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<!-- FLEX BANNER -->
+<section style="padding:0 0 5.2rem">
+  <div class="wrap">
+    <div style="background:var(--pine);color:#eef2ec;border-radius:24px;padding:2.4rem 2.6rem;display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;box-shadow:var(--shadow)">
+      <img src="%%IMG:wg-ext%%" alt="Flex space building at 951 West Gate Rd, Cookeville" style="width:320px;max-width:100%;height:200px;object-fit:cover;border-radius:14px;flex-shrink:0">
+      <div style="max-width:560px">
+        <div class="eyebrow" style="color:#e8c98c">Commercial · Cookeville</div>
+        <h2 style="color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);margin:.5rem 0 .5rem">Need shop or flex space?</h2>
+        <p style="color:#cfdccf">Our 951 West Gate Rd flex building is fully leased — and we're developing more. Join the list for first word on future bays in Cookeville, Crossville, Livingston, and Monterey.</p>
+      </div>
+      <a class="btn btn-gold" href="flex-space.html">See the Flex Space</a>
+    </div>
+  </div>
+</section>
+
+<section id="refer" style="padding-top:0">
+  <div class="wrap">
+    <div class="listing reveal" style="display:block;background:var(--pine);border:none;color:#eef2ec;margin-bottom:0">
+      <div style="padding:2.4rem 2.4rem 2.6rem">
+        <div class="eyebrow" style="color:#e8c98c">Join the List &amp; Save</div>
+        <h2 style="color:#fff;font-size:clamp(1.8rem,3.4vw,2.5rem);margin:.55rem 0 .7rem">Get $250 toward your lease-to-own home.</h2>
+        <p style="color:#cfdccf;max-width:62ch">Join the Bartlett Investments List before you apply for any of our lease-to-own homes, and we'll credit <strong style="color:#e8c98c">$250 toward your option money</strong> when you move in. Looking with a friend or family member? Send them this page — if they join the list before they apply, the credit is theirs too.</p>
+        <div class="steps" style="margin-top:1.6rem">
+          <div class="step" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)">
+            <div class="num" style="background:var(--brass)">1</div>
+            <h3 style="color:#fff">Join the list</h3>
+            <p style="color:#cfdccf">Add your name with the form below — or by email — before you apply for a home.</p>
+          </div>
+          <div class="step" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)">
+            <div class="num" style="background:var(--brass)">2</div>
+            <h3 style="color:#fff">You apply &amp; move in</h3>
+            <p style="color:#cfdccf">Apply on Hemlane, get screened and approved, sign your lease-to-own, and move in.</p>
+          </div>
+          <div class="step" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)">
+            <div class="num" style="background:var(--brass)">3</div>
+            <h3 style="color:#fff">$250 credited</h3>
+            <p style="color:#cfdccf">After you sign, pay your option money, and complete your first month in the home, we credit $250 toward your option money.</p>
+          </div>
+        </div>
+        <div class="lcta" style="margin-top:1.7rem">
+          <a class="btn btn-gold" href="#join">Join the List</a>
+          <a class="btn btn-ghost" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbartlettinvest-png.github.io%2Fbartlett-investments%2F" target="_blank" rel="noopener">Share on Facebook</a>
+          <a class="btn btn-ghost" href="sms:?&amp;body=Check%20out%20these%20lease-to-own%20homes%20in%20Middle%20Tennessee%20—%20move%20in%20now%2C%20buy%20at%20a%20locked%20price%3A%20https%3A%2F%2Fbartlettinvest-png.github.io%2Fbartlett-investments%2F">Share by Text</a>
+        </div>
+        <p class="fineprint" style="color:#9db3a1">Terms: you must join the Bartlett Investments List (form below, or email bartlettinvestmentstn@gmail.com) before you apply for the home. The $250 is credited toward your option money after you sign, pay your option money, and complete your first month in the home. One credit per household. Bartlett Investments may change or end this promotion at any time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coming">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Coming to Market</div>
+      <h2>Brand-new builds, offered lease-to-own</h2>
+      <p>Two new-construction homes going up now in Sparta, built by Michael Bartlett Construction. Lease-to-own terms will be offered at completion — join the waitlist and you'll get the details before they hit the market.</p>
+    </div>
+    <div class="soon-grid">
+      <div class="soon-card reveal">
+        <div class="plan"><img src="%%IMG:cherry-plan%%" alt="Floor plan of the Cherry Creek new construction homes — vaulted great room design"></div>
+        <div class="sbody">
+          <span class="pill">Under Construction · Spring 2027</span>
+          <h3>2561 Cherry Creek Road</h3>
+          <div class="addr">Sparta, TN 38583</div>
+          <div class="specs">
+            <span class="spec">3 bed · 2 bath</span><span class="spec">1,336 sq ft</span><span class="spec">Vaulted great room</span><span class="spec">9-ft walls</span>
+          </div>
+          <p class="desc" style="color:#37443a;font-size:.97rem;margin-bottom:1.2rem">Brand-new construction — spray-foam insulated, energy-efficient, and never lived in. Planned lease-to-own at <strong>$1,800/month</strong>.</p>
+          <a class="btn btn-outline" href="mailto:bartlettinvestmentstn@gmail.com?subject=Waitlist%20—%202561%20Cherry%20Creek%20Rd&body=Hi%20Michael%2C%0A%0APlease%20add%20me%20to%20the%20waitlist%20for%20the%20new%20construction%20lease-to-own%20at%202561%20Cherry%20Creek%20Rd%2C%20Sparta.%0A%0AName%3A%0APhone%3A">Join the Waitlist</a>
+        </div>
+      </div>
+      <div class="soon-card reveal">
+        <div class="plan"><img src="%%IMG:cherry-plan%%" alt="Floor plan of the Cherry Creek new construction homes — vaulted great room design"></div>
+        <div class="sbody">
+          <span class="pill">Under Construction · Spring 2027</span>
+          <h3>2523 Cherry Creek Road</h3>
+          <div class="addr">Sparta, TN 38583</div>
+          <div class="specs">
+            <span class="spec">3 bed · 2 bath</span><span class="spec">1,336 sq ft</span><span class="spec">Vaulted great room</span><span class="spec">9-ft walls</span>
+          </div>
+          <p class="desc" style="color:#37443a;font-size:.97rem;margin-bottom:1.2rem">The sister build to 2561, on the same quiet Sparta road — same vaulted great-room plan, same new-everything finish. Planned lease-to-own at <strong>$1,800/month</strong>.</p>
+          <a class="btn btn-outline" href="mailto:bartlettinvestmentstn@gmail.com?subject=Waitlist%20—%202523%20Cherry%20Creek%20Rd&body=Hi%20Michael%2C%0A%0APlease%20add%20me%20to%20the%20waitlist%20for%20the%20new%20construction%20lease-to-own%20at%202523%20Cherry%20Creek%20Rd%2C%20Sparta.%0A%0AName%3A%0APhone%3A">Join the Waitlist</a>
+        </div>
+      </div>
+</div>
+    <figure style="margin:2rem 0 0">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem">
+        <img src="%%IMG:cherry-bath%%" alt="Example photo — primary bathroom of a finished Bartlett home in the same layout" style="width:100%;height:230px;object-fit:cover;border-radius:12px;display:block">
+        <img src="%%IMG:cherry-kitchen%%" alt="Example photo — kitchen of a finished Bartlett home in the same layout" style="width:100%;height:230px;object-fit:cover;border-radius:12px;display:block">
+        <img src="%%IMG:cherry-bath2%%" alt="Example photo — hall bathroom of a finished Bartlett home in the same layout" style="width:100%;height:230px;object-fit:cover;border-radius:12px;display:block">
+      </div>
+      <figcaption style="text-align:center;color:var(--muted);font-size:.92rem;margin-top:.8rem">Example photos — a finished Bartlett home in the <strong>same layout</strong>. The Cherry Creek homes will look like this: white siding, black windows and gutters, covered front porch, and the same black-fixture, LVP-floor finish inside.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- JOIN THE LIST -->
+<section id="join" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Stay in the Loop</div>
+      <h2>Get notified when the next one opens up</h2>
+      <p>Join the list and tell us what you're looking for — which markets, a lease-to-own home, flex space, or a rental, and the details that matter to you. When something matching comes available, you hear about it by email first.</p>
+    </div>
+    <div style="max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 26px rgba(22,36,27,.07)">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeXtDCsnkUw6eTEi8Lok6n54cAZaeiMDHIm3_Pr7dec42BIjg/viewform?embedded=true" style="width:100%;height:1250px;border:0;display:block" loading="lazy" title="Join the Bartlett Investments List">Loading…</iframe>
+    </div>
+    <p style="text-align:center;margin-top:1rem;color:var(--muted);font-size:.9rem">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSeXtDCsnkUw6eTEi8Lok6n54cAZaeiMDHIm3_Pr7dec42BIjg/viewform" target="_blank" rel="noopener" style="color:var(--brass-d);font-weight:600">Open it in a new tab</a>.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <div class="eyebrow" style="color:#e8c98c">Local &amp; Owner-Managed</div>
+        <h2 style="font-size:clamp(1.9rem,3.6vw,2.6rem);margin:.55rem 0 .8rem">Homes from a builder, not a call center</h2>
+        <p>Bartlett Investments is a family-run housing company based in Cookeville, Tennessee. Our homes are built and renovated by Michael Bartlett Construction and managed directly by the owner — so when you apply, tour, or sign, you're dealing with the person whose name is on the company. We started offering lease-to-own because too many good families in the Upper Cumberland were stuck renting while they got mortgage-ready. This program gives them a home, a locked price, and a real timeline to ownership.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><strong>35+</strong><small>homes owned &amp; managed across the Upper Cumberland</small></div>
+        <div class="stat"><strong>3 yrs</strong><small>locked purchase price on every lease-to-own</small></div>
+        <div class="stat"><strong>$11–12K</strong><small>typical option credit banked by closing day</small></div>
+        <div class="stat"><strong>Local</strong><small>built, renovated &amp; managed by the owner</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Questions</div>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>How does lease-to-own work here?</summary>
+        <div class="a">You lease the home for 2 years — with a pre-priced paid 1-year extension available if you need more time — with a written option to buy it at a price locked on day one. You put down $5,000 in option money at signing and pay $200 a month in option installments — all of it credited toward your purchase price when you buy. At any point during the term (typically at the end), you get a mortgage and close, and the home is yours.</div>
+      </details>
+      <details>
+        <summary>What do I need to qualify?</summary>
+        <div class="a">Start with the application and screening on Hemlane — credit, income (generally about 3× the rent), and rental history. Before signing a lease-to-own, a mortgage broker reviews your situation and confirms there's a realistic path to a home loan within the 2-year term. If the path isn't there yet, we'll tell you honestly — and where possible, offer a straight lease instead.</div>
+      </details>
+      <details>
+        <summary>What if I decide not to buy?</summary>
+        <div class="a">The option is yours to use or not. If you don't buy, the option money and installments are non-refundable — that's what holds your price and takes the home off the market for three years. Your lease simply runs its normal course, and there's no penalty beyond losing the option.</div>
+      </details>
+      <details>
+        <summary>Does paying rent help my credit?</summary>
+        <div class="a">It can. On-time payments can be reported to the credit bureaus through our rent-reporting tools, which helps many tenants build the score they need to qualify for their mortgage. We also check in at months 12 and 18 with a mortgage broker so you always know exactly where you stand.</div>
+      </details>
+      <details>
+        <summary>Can I have pets?</summary>
+        <div class="a">Yes — pets are welcome at $50/month per pet plus a $300 one-time pet fee per pet. Some breed restrictions apply; ask us if you're unsure about yours.</div>
+      </details>
+      <details>
+        <summary>Who handles repairs?</summary>
+        <div class="a">You handle small repairs up to $500 — it's your future home, and that's part of keeping the program affordable. The major systems are on us during the lease.</div>
+      </details>
+      <details>
+        <summary>Can I tour a home before applying?</summary>
+        <div class="a">Showings are scheduled after your application is approved. It keeps things serious, protects everyone's time, and approved applicants always get the first look. Apply on Hemlane — it only takes a few minutes — and once you're approved, we'll reach out to schedule your showing.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Bartlett Investments</h4>
+        <p>Lease-to-own homes and quality rentals across Tennessee's Upper Cumberland — Cookeville, Smithville, Rickman, Sparta and Crossville.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: <a href="mailto:bartlettinvestmentstn@gmail.com">bartlettinvestmentstn@gmail.com</a><br>
+        Cookeville, Tennessee</p>
+        <p style="margin-top:.6rem">To keep things efficient, listing inquiries go through Hemlane applications and email — we respond to every inquiry, and once your application is approved, we'll contact you to set up your showing.</p>
+      </div>
+      <div>
+        <h4>Get Started</h4>
+        <p><a href="#homes">Available lease-to-own homes</a><br>
+        <a href="#coming">Coming soon — new construction</a><br>
+        <a href="#how">How lease-to-own works</a></p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Bartlett Investments LLC. All rights reserved.</span>
+      <span>Homes on this site are owned and offered by Bartlett Investments LLC. The owner is a licensed Tennessee real estate agent; these homes are offered by the owner, not through a brokerage.</span>
+      <span>Applications &amp; screening processed securely through Hemlane.</span>
+      <span>Equal Housing Opportunity.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn btn-gold" href="#homes">See Homes &amp; Apply</a>
+  <a class="btn btn-dark" href="mailto:bartlettinvestmentstn@gmail.com?subject=Listing%20inquiry%20—%20Bartlett%20Investments">Email Us</a>
+</div>
+
+<div id="lightbox"><button aria-label="Close">×</button><img alt="Enlarged listing photo"></div>
+
+<script>
+// Gallery switching
+document.querySelectorAll('img[data-clone]').forEach(function(im){
+  var s=document.querySelector(im.dataset.clone); if(s) im.src=s.src;
+});
+document.querySelectorAll('[data-gallery]').forEach(function(g){
+  var main=g.querySelector('.main');
+  g.querySelectorAll('.thumbs img').forEach(function(t){ if(t.src.indexOf('data:image/gif')===0) t.src=main.src; });
+  g.querySelectorAll('.thumbs img').forEach(function(t){
+    t.addEventListener('click',function(){
+      main.src=t.src; main.alt=t.alt;
+      g.querySelectorAll('.thumbs img').forEach(function(x){x.classList.remove('active')});
+      t.classList.add('active');
+    });
+  });
+  main.addEventListener('click',function(){
+    var lb=document.getElementById('lightbox');
+    lb.querySelector('img').src=main.src;
+    lb.classList.add('open');
+  });
+});
+document.getElementById('lightbox').addEventListener('click',function(){this.classList.remove('open')});
+// Unstaged photo toggles
+document.querySelectorAll('[data-unstaged]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.unstaged);
+    if(t.hasAttribute('hidden')){t.removeAttribute('hidden');b.textContent='Hide the unstaged photos';}
+    else{t.setAttribute('hidden','');b.textContent='See the rooms empty — unstaged photos';}
+  });
+});
+// Reveal on scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
